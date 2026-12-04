@@ -36,3 +36,7 @@ TALLER 3/
     ├── css/            # Estilos personalizados
     └── img/            # Imágenes, GIFs (oceano.gif) y logotipos
 
+Enlaces: render [https://libreria-segunda-mano-api.onrender.com](https://libreria-segunda-mano-api.onrender.com)
+         vercel: [https://react-t-3-seven.vercel.app](https://react-t-3-seven.vercel.app)
+
+Autor Elián Mendoza.
